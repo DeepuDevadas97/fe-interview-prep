@@ -1,3 +1,4 @@
+import Directory from "./Directory";
 import Wizard from "./Wizard";
 import Search from "./Search";
 import Todo from "./Todo";
@@ -6,6 +7,7 @@ const pages: [string, string, ComponentType][] = [
   ["/todo", "Todo App", Todo],
   ["/search", "Live Search", Search],
   ["/register", "Registration Wizard", Wizard],
+  ["/table", "Data Table", Directory],
 ];
 export default function App() {
   const [path, title, Page] = pages.find(

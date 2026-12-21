@@ -1,9 +1,11 @@
+import Wizard from "./Wizard";
 import Search from "./Search";
 import Todo from "./Todo";
 import type { ComponentType } from "react";
 const pages: [string, string, ComponentType][] = [
   ["/todo", "Todo App", Todo],
   ["/search", "Live Search", Search],
+  ["/register", "Registration Wizard", Wizard],
 ];
 export default function App() {
   const [path, title, Page] = pages.find(

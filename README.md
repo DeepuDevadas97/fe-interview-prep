@@ -7,3 +7,4 @@ Run `npm test`, `npm run lint`, `npm run typecheck` and `npm run build` before s
 |---|---|---|
 | 1 | Todo App | [#1](https://github.com/DeepuDevadas97/fe-interview-prep/pull/1) |
 | 2 | Live Search | [#2](https://github.com/DeepuDevadas97/fe-interview-prep/pull/2) |
+| 3 | Registration Wizard | [#3](https://github.com/DeepuDevadas97/fe-interview-prep/pull/3) |

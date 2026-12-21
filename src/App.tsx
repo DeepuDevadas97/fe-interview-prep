@@ -1,6 +1,10 @@
+import Search from "./Search";
 import Todo from "./Todo";
 import type { ComponentType } from "react";
-const pages: [string, string, ComponentType][] = [["/todo", "Todo App", Todo]];
+const pages: [string, string, ComponentType][] = [
+  ["/todo", "Todo App", Todo],
+  ["/search", "Live Search", Search],
+];
 export default function App() {
   const [path, title, Page] = pages.find(
     ([url]) => location.pathname === url,

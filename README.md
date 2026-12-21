@@ -6,3 +6,4 @@ Run `npm test`, `npm run lint`, `npm run typecheck` and `npm run build` before s
 | # | Question | PR link |
 |---|---|---|
 | 1 | Todo App | [#1](https://github.com/DeepuDevadas97/fe-interview-prep/pull/1) |
+| 2 | Live Search | [#2](https://github.com/DeepuDevadas97/fe-interview-prep/pull/2) |

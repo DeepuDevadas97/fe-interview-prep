@@ -1,3 +1,4 @@
+import Account from "./Account";
 import Directory from "./Directory";
 import Wizard from "./Wizard";
 import Search from "./Search";
@@ -8,6 +9,7 @@ const pages: [string, string, ComponentType][] = [
   ["/search", "Live Search", Search],
   ["/register", "Registration Wizard", Wizard],
   ["/table", "Data Table", Directory],
+  ["/account", "Login & Session Handling", Account],
 ];
 export default function App() {
   const [path, title, Page] = pages.find(
